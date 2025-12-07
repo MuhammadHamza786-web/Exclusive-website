@@ -1,0 +1,752 @@
+:root {
+    --text1-color: #FAFAFA;
+    --text2-color: #000000;
+    --secondary-color: #F5F5F5;
+    --secondary2-color: #DB4444;
+    --button-color: #00FF66;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "TASA Orbiter", sans-serif;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 140px;
+    align-items: center;
+}
+
+header .logo img {
+    width: 120px;
+    height: 35px;
+}
+
+header nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+}
+
+header nav ul a {
+    text-decoration: none;
+    color: var(--text2-color);
+    font-size: 18px;
+    line-height: 24px;
+    cursor: pointer;
+
+}
+
+header nav ul a:hover {
+    color: gray;
+}
+
+header .searching {
+    display: flex;
+    gap: 25px;
+
+}
+
+header .search .input {
+    position: relative;
+
+}
+
+header .search .input input {
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--secondary-color);
+
+}
+
+header .search i {
+    position: absolute;
+    top: 6px;
+    right: 0;
+    font-size: 22px;
+}
+
+header .searching .hearticon i {
+    font-size: 30px;
+}
+
+.section1 {
+    padding: 40px 135px;
+}
+
+.section1 .sectioncontainer {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--text2-color);
+    align-items: center;
+
+}
+
+.section1 .sectioncontainer .leftcontant {
+    padding: 0px 64px;
+}
+
+.section1 .sectioncontainer .leftcontant .icon {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.section1 .sectioncontainer .leftcontant .icon p {
+    color: var(--text1-color);
+    font-size: 15px;
+
+
+}
+
+.section1 .sectioncontainer .leftcontant h1 {
+    color: var(--text1-color);
+    font-weight: 600;
+    padding: 20px 0px;
+    font-size: 50px;
+    line-height: 60px;
+    letter-spacing: 4%;
+}
+
+.section1 .sectioncontainer .leftcontant a span {
+
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+.section1 .sectioncontainer .leftcontant a {
+    color: var(--text1-color);
+    gap: 5px;
+}
+
+.section1 .sectioncontainer .leftcontant a:hover {
+    color: aqua;
+}
+
+.section2 {
+    padding: 40px 135px;
+}
+
+.section2 .mainsection .heading {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: var(--secondary2-color);
+    gap: 15px;
+    font-weight: 600;
+    line-height: 20px;
+
+}
+
+.section2 .mainsection .heading .box {
+    height: 50px;
+    width: 20px;
+    background-color: var(--secondary2-color);
+    border-radius: 2px;
+}
+
+.section3 {
+    display: flex;
+    padding: 0px 135px;
+    gap: 80px;
+    align-items: center;
+}
+
+.flashSale {
+    justify-content: space-between;
+}
+
+.section3 .heading h1 {
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 50px;
+    letter-spacing: 4%;
+
+}
+
+.section3 .countdown {
+    display: flex;
+    gap: 20px;
+}
+
+.section3 .countdown section {
+    text-align: center;
+}
+
+.countdown .section h6 {
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 20px;
+}
+
+.countdown .section h5 {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 30px;
+    letter-spacing: 4%;
+
+}
+
+.countdown .seprater {
+    color: var(--secondary2-color);
+    font-size: 30px;
+}
+
+.section3 .rightsection .icon {
+    display: flex;
+    gap: 15px;
+
+}
+
+.section3 .rightsection .icon .sliderbtn {
+    background-color: var(--secondary-color);
+    text-align: center;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+
+}
+
+.sectionbody {
+    padding: 30px 135px;
+}
+
+.sectionbody .card .productcard {
+    display: flex;
+    gap: 10px;
+}
+
+.sectionbody .card .productcard .imgcontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 300px;
+    height: 300px;
+    border-radius: 5px;
+    background-color: var(--secondary-color);
+}
+
+.sectionbody .card .productcard .imgcontainer .cardText {
+    padding-top: 20px;
+}
+
+.sectionbody .card .productcard .imgcontainer .dollar {
+    padding-top: 10px;
+    color: var(--secondary2-color);
+}
+
+.sectionbody .card .productcard .imgcontainer .dollar span {
+    color: gray;
+}
+
+.sectionbody .card .productcard .imgcontainer .discount {
+    position: absolute;
+    background-color: var(--secondary2-color);
+    top: 12px;
+    left: 12px;
+    color: white;
+    font-size: 18px;
+    padding: 5px;
+    border-radius: 2px;
+
+}
+
+.sectionbody .card .productcard .imgcontainer .actionbtns {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+
+.actionbtns .actionbtn1 {
+    background-color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    padding: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.actionbtns .actionbtn2 {
+    background-color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    padding: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sectionbtn {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.sectionbtn .viewbtn button {
+    background-color: var(--secondary2-color);
+    padding: 16px 50px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 5px;
+    color: white;
+    transition: all 0.4s ease-in-out;
+    border: 1px solid var(--secondary2-color);
+}
+
+.sectionbtn .viewbtn button:hover {
+    color: var(--secondary2-color);
+    background-color: #F5F5F5;
+
+
+}
+
+.musicsection {
+    display: flex;
+    padding: 0px 135px;
+}
+
+.musicsection .Enhancemusic {
+    display: flex;
+    background-color: var(--text2-color);
+
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant {
+    padding: 40px 50px;
+
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant h6 {
+    color: var(--button-color);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 20px;
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant h1 {
+    font-weight: 600;
+    font-size: 45px;
+    padding-top: 10px;
+    color: var(--text1-color);
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant .timeperiod {
+    display: flex;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant .timeperiod .countnumber {
+    background-color: var(--text1-color);
+    border-radius: 50%;
+    padding: 30px;
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant .timeperiod .countnumber h5 {
+    display: flex;
+    justify-content: center;
+    color: var(--text2-color);
+    background-color: var(--text1-color);
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant .timeperiod .countnumber h4 {
+    display: flex;
+    justify-content: center;
+    font-size: 12px;
+    color: var(--text2-color);
+
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant .buynowbtn {
+    padding: 20px 0px;
+}
+
+
+.musicsection .Enhancemusic .Enhancemusiccontant .buynowbtn button {
+    font-weight: 500;
+    padding: 16px 40px;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: var(--button-color);
+    color: var(--text1-color);
+    border: none;
+    outline: none;
+    transition: all 0.4s ease-in-out;
+    border: 1px solid var(--button-color);
+}
+
+.musicsection .Enhancemusic .Enhancemusiccontant .buynowbtn button:hover {
+    color: var(--button-color);
+    background-color: var(--text1-color);
+}
+
+.exploreproduct {
+    display: flex;
+    align-items: center;
+    padding: 30px 135px;
+}
+
+.exploreproduct .lefttext .boxtext .box {
+    height: 50px;
+    width: 20px;
+    background-color: var(--secondary2-color);
+    border-radius: 2px;
+}
+
+.exploreproduct .lefttext .boxtext h5 {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: var(--secondary2-color);
+    gap: 15px;
+    font-weight: 600;
+    line-height: 20px;
+
+}
+
+.exploreproduct .lefttext .boxtext {
+    display: flex;
+    gap: 15px;
+}
+
+.exploreproduct .lefttext h1 {
+
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 4%;
+    padding: 20px 0px;
+}
+
+.section4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 135px;
+}
+
+.section4 .lefttext .boxtext .box {
+    height: 50px;
+    width: 20px;
+    background-color: var(--secondary2-color);
+    border-radius: 2px;
+}
+
+.section4 .lefttext .boxtext h5 {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: var(--secondary2-color);
+    gap: 15px;
+    font-weight: 600;
+    line-height: 20px;
+
+}
+
+.section4 .lefttext .boxtext {
+    display: flex;
+    gap: 15px;
+
+}
+
+.section4 .rightsetion .icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.section4 .lefttext h1 {
+
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 4%;
+    padding: 20px 0px;
+}
+
+.section4 .rightsetion .icon .sliderbtn {
+    background-color: var(--secondary-color);
+    padding: 8px 8px;
+    border-radius: 50%;
+}
+
+.section4 .lefttext .boxtext {
+    gap: 16px;
+}
+
+.compunentsection {
+    padding: 0px 135px;
+
+}
+
+.compunentsection .compunenet {
+    display: flex;
+    gap: 20px;
+    text-align: center;
+
+}
+
+.compunentsection .compunenet .image {
+    border: 1px solid var(--secondary-color);
+
+}
+
+.compunentsection .compunenet img {
+    width: 50px;
+    height: 50px;
+    padding: 25px 57px;
+
+}
+
+.compunentsection .compunenet #Camera {
+    background-color: var(--secondary2-color);
+    color: white;
+
+}
+
+.sellproduct {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 135px;
+}
+
+.sellproduct .lefttext .boxtext .box {
+    height: 50px;
+    width: 20px;
+    background-color: var(--secondary2-color);
+    border-radius: 2px;
+}
+
+.sellproduct .lefttext .boxtext h5 {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: var(--secondary2-color);
+    gap: 15px;
+    font-weight: 600;
+    line-height: 20px;
+
+}
+
+.sellproduct .lefttext .boxtext {
+    display: flex;
+    gap: 15px;
+
+
+}
+
+.sellproduct .lefttext h1 {
+
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 4%;
+    padding: 20px 0px;
+}
+
+.sellproduct .rightbtn .viewbtn button {
+
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+    background-color: var(--secondary2-color);
+    border: none;
+    outline: none;
+    border-radius: 2px;
+    padding: 16px 48px;
+    transition: all 0.4s ease-in-out;
+    border: 1px solid var(--secondary2-color);
+}
+
+.sellproduct .rightbtn .viewbtn button:hover {
+
+    color: var(--secondary2-color);
+    background-color: white;
+
+}
+
+.Explore-prduct {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.Explore-prduct .viewbtn button {
+    padding: 15px 30px;
+    color: var(--text1-color);
+    background-color: var(--secondary2-color);
+    border: none;
+    outline: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.4 ease-in-out;
+    border: 1px solid var(--secondary2-color);
+
+}
+
+.Explore-prduct .viewbtn button:hover {
+    color: var(--secondary2-color);
+    background-color: var(--text1-color);
+}
+
+.Arrival {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 135px;
+}
+
+.Arrival .boxtext .box {
+    height: 50px;
+    width: 20px;
+    background-color: var(--secondary2-color);
+    border-radius: 2px;
+}
+
+.Arrival .lefttext .boxtext h5 {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: var(--secondary2-color);
+    gap: 15px;
+    font-weight: 600;
+    line-height: 20px;
+
+}
+
+.Arrival .lefttext .boxtext {
+    display: flex;
+    gap: 15px;
+
+
+}
+
+.Arrival .lefttext h1 {
+
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 4%;
+    padding: 20px 0px;
+}
+
+.collectionsection {
+    display: flex;
+    padding: 0px 135px;
+}
+
+.collectionsection .section1 {
+    padding-right: 0 !important;
+    background-color: var(--text2-color);
+}
+
+.collectionsection .section1 img {
+    height: 350px;
+    width: 350px;
+}
+
+.collectionsection .section2 {
+    padding-right: 0 !important;
+    max-width: 500px;
+}
+
+.collectionsection .section2 .cetagory {
+    display: flex;
+    gap: 10px;
+    padding-top: 40px;
+}
+
+.collectionsection .section2 .cetagory .speaker {
+    background-color: var(--text2-color);
+}
+
+.collectionsection .section2 .cetagory .perfume {
+    background-color: var(--text2-color);
+}
+
+.servicecontainer {
+    display: flex;
+    padding-top: 40px;
+    justify-content: space-evenly;
+
+}
+
+.servicecontainer .service {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.servicecontainer .service img {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-self: center;
+    margin-bottom: 20px;
+}
+
+.servicecontainer .service p {
+    margin-top: 10px;
+}
+
+.footermaindiv {
+    display: flex;
+    margin-top: 40px;
+
+    background-color: var(--text2-color);
+}
+
+.footermaindiv .footersection {
+    padding: 80px 135px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 50px;
+    color: var(--text1-color);
+}
+
+.footermaindiv .footersection .subscribe {
+    line-height: 40px;
+
+}
+
+.footermaindiv .footersection .support {
+    line-height: 40px;
+}
+
+.footermaindiv .footersection .Account {
+    line-height: 40px;
+}
+
+.footermaindiv .footersection .Quicklink {
+    line-height: 40px;
+}
